@@ -3,3 +3,8 @@
 
 # npx skills lock file (local skill install state, not shared)
 skills-lock.json
+
+# Local agent instruction files: kept on the maintainer's machine, not published.
+AGENTS.md
+CLAUDE.md
+GEMINI.md
